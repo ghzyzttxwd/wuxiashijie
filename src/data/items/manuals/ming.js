@@ -1,9 +1,0 @@
-import {COMMON_MARTIAL_MANUALS}from'./common.js';
-import {HUASHAN_MARTIAL_MANUALS}from'./huashan.js';
-import {SONGSHAN_MARTIAL_MANUALS}from'./songshan.js';
-import {SHAOLIN_MARTIAL_MANUALS}from'./shaolin.js';
-import {HULONG_MARTIAL_MANUALS}from'./hulong.js';
-import {SUNMOON_MARTIAL_MANUALS}from'./sunmoon.js';
-
-export const MING_MARTIAL_MANUALS=[...COMMON_MARTIAL_MANUALS,...HUASHAN_MARTIAL_MANUALS,...SONGSHAN_MARTIAL_MANUALS,...SHAOLIN_MARTIAL_MANUALS,...HULONG_MARTIAL_MANUALS,...SUNMOON_MARTIAL_MANUALS];
-export const MING_MARTIAL_MANUAL_BY_ID=Object.fromEntries(MING_MARTIAL_MANUALS.map(x=>[x.id,x]));
